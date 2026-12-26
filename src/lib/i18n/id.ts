@@ -14,10 +14,13 @@ export const id: Translations = {
     subtitle: 'Mahasiswa Magister Psikologi',
     cta: 'Hubungi Saya',
     tagline: 'Psikologi Klinis & Kesejahteraan',
-    stats: [
-      { number: '11+', label: 'Pengalaman' },
-      // { number: '3.82', label: 'IPK' }
-    ]
+    current: {
+      label: 'Saat Ini',
+      items: [
+        { role: 'Asisten Program Akademik', org: 'Fakultas Psikologi UGM' },
+        { role: 'Administrator Tes Psikologi', org: 'Biro Psikologi Detection' }
+      ]
+    }
   },
   about: {
     title: 'Tentang Saya',

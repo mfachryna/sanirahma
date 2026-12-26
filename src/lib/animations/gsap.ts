@@ -139,7 +139,7 @@ export function animateHero() {
   );
 
   tl.fromTo(
-    '.stats-grid',
+    '.current-card',
     { opacity: 0, y: 10 },
     { opacity: 1, y: 0, duration: 0.4, ease: defaultEase },
     0.45

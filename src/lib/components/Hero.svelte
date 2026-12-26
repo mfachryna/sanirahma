@@ -100,15 +100,26 @@
         </a>
       </div>
 
-      <!-- Stats -->
-      <div class="stats-grid">
-        {#each $t.hero.stats as stat}
-          <div class="stat-item">
-            <span class="stat-number">{stat.number}</span>
-            <span class="stat-label">{stat.label}</span>
-          </div>
-        {/each}
-      </div>
+      <!-- Current Roles -->
+      <a href="#experience" class="current-card">
+        <div class="current-header">
+          <span class="current-label">
+            <span class="live-dot"></span>
+            {$t.hero.current.label}
+          </span>
+          <svg class="current-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </div>
+        <div class="current-grid">
+          {#each $t.hero.current.items as item}
+            <div class="current-item">
+              <span class="current-role">{item.role}</span>
+              <span class="current-org">{item.org}</span>
+            </div>
+          {/each}
+        </div>
+      </a>
     </div>
   </div>
 
@@ -309,24 +320,68 @@
     @apply w-[18px] h-[18px];
   }
 
-  /* Stats */
-  .stats-grid {
-    @apply flex  gap-5 p-4 rounded-xl w-full justify-evenly ;
-    background: rgba(255,255,255,0.85);
+  /* Current Roles */
+  .current-card {
+    @apply block w-full p-4 rounded-xl text-left transition-all duration-300 no-underline;
+    background: rgba(255,255,255,0.78);
     backdrop-filter: blur(10px);
-    border: 1px solid rgba(255,255,255,0.5);
+    border: 1px solid rgba(91,138,114,0.14);
+    box-shadow: 0 4px 20px rgba(91,138,114,0.05);
   }
 
-  .stat-item {
-    @apply text-center;
+  .current-card:hover {
+    @apply -translate-y-0.5;
+    background: rgba(255,255,255,0.92);
+    border-color: rgba(91,138,114,0.35);
+    box-shadow: 0 10px 30px rgba(91,138,114,0.1);
   }
 
-  .stat-number {
-    @apply block text-xl font-bold;
+  .current-header {
+    @apply flex items-center justify-between mb-3;
+  }
+
+  .current-label {
+    @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-widest;
     color: var(--color-primary-500);
   }
 
-  .stat-label {
+  .live-dot {
+    @apply relative w-2 h-2 rounded-full;
+    background: var(--color-primary-500);
+  }
+
+  .live-dot::after {
+    content: '';
+    @apply absolute inset-0 rounded-full;
+    background: var(--color-primary-500);
+    animation: live-ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  .current-arrow {
+    @apply w-4 h-4 transition-transform duration-300;
+    color: var(--color-text-muted);
+  }
+
+  .current-card:hover .current-arrow {
+    @apply translate-x-1;
+    color: var(--color-primary-500);
+  }
+
+  .current-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 gap-3;
+  }
+
+  .current-item {
+    @apply flex flex-col gap-0.5 pl-3;
+    border-left: 2px solid rgba(201,168,124,0.55);
+  }
+
+  .current-role {
+    @apply text-sm font-semibold leading-snug;
+    color: var(--color-text);
+  }
+
+  .current-org {
     @apply text-xs;
     color: var(--color-text-muted);
   }
@@ -364,5 +419,9 @@
   @keyframes scroll-bounce {
     0%, 100% { top: 0; opacity: 1; }
     50% { top: 25px; opacity: 0.5; }
+  }
+
+  @keyframes live-ping {
+    75%, 100% { transform: scale(2.2); opacity: 0; }
   }
 </style>

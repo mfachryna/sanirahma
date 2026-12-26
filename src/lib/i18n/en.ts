@@ -12,10 +12,13 @@ export const en = {
     subtitle: 'Master of Psychology Student',
     cta: 'Get in Touch',
     tagline: 'Clinical Psychology & Well-Being',
-    stats: [
-      { number: '11+', label: 'Experiences' },
-      // { number: '3.82', label: 'GPA' }
-    ]
+    current: {
+      label: 'Currently',
+      items: [
+        { role: 'Academic Program Assistant', org: 'Fakultas Psikologi UGM' },
+        { role: 'Psychological Test Administrator', org: 'Biro Psikologi Detection' }
+      ]
+    }
   },
   about: {
     title: 'About Me',
