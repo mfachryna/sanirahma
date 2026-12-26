@@ -13,7 +13,7 @@ export const en = {
     cta: 'Get in Touch',
     tagline: 'Clinical Psychology & Well-Being',
     stats: [
-      { number: '9+', label: 'Experiences' },
+      { number: '11+', label: 'Experiences' },
       { number: '200+', label: 'Clients' },
       { number: '13+', label: 'Tools' },
       // { number: '3.82', label: 'GPA' }
@@ -35,6 +35,31 @@ export const en = {
     subtitle: 'Professional Journey',
     present: 'Present',
     items: [
+      {
+        company: 'Fakultas Psikologi UGM',
+        role: 'Academic Program Assistant (Professional Psychology)',
+        type: 'Part-time',
+        period: 'Nov 2026 - Present',
+        description: 'Professional Psychology Program',
+        highlights: [
+          'Supported academic administration and day-to-day coordination for the Professional Psychology Program',
+          'Assisted with scheduling, academic documentation, and correspondence between faculty and students',
+          'Coordinated logistics and administrative preparation for lectures, workshops, and program activities',
+          'Maintained organized student records and academic reporting to ensure smooth program operations'
+        ]
+      },
+      {
+        company: 'Fakultas Psikologi UGM',
+        role: 'Class Assistant (Master of Psychology Program)',
+        type: 'Part-time',
+        period: 'Feb 2026 - Dec 2026',
+        description: 'Master of Psychology Program',
+        highlights: [
+          'Assisted course instructors with class coordination and administration for graduate-level courses',
+          'Supported course delivery for Global Mental Health and Clinical Psychology Research Methods',
+          'Coordinated class schedules, learning materials, and student communication throughout the semester'
+        ]
+      },
       {
         company: 'Biro Psikologi Detection',
         role: 'Psychological Test Administrator',

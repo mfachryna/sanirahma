@@ -15,7 +15,7 @@ export const id: Translations = {
     cta: 'Hubungi Saya',
     tagline: 'Psikologi Klinis & Kesejahteraan',
     stats: [
-      { number: '9+', label: 'Pengalaman' },
+      { number: '11+', label: 'Pengalaman' },
       { number: '200+', label: 'Klien' },
       { number: '13+', label: 'Alat' },
       // { number: '3.82', label: 'IPK' }
@@ -37,6 +37,31 @@ export const id: Translations = {
     subtitle: 'Perjalanan Profesional',
     present: 'Sekarang',
     items: [
+      {
+        company: 'Fakultas Psikologi UGM',
+        role: 'Asisten Program Akademik (Psikologi Profesi)',
+        type: 'Paruh Waktu',
+        period: 'Nov 2026 - Sekarang',
+        description: 'Program Pendidikan Profesi Psikologi',
+        highlights: [
+          'Mendukung administrasi akademik dan koordinasi operasional harian Program Pendidikan Profesi Psikologi',
+          'Membantu penjadwalan, dokumentasi akademik, serta komunikasi antara dosen dan mahasiswa',
+          'Mengkoordinasikan logistik dan persiapan administratif untuk perkuliahan, workshop, dan kegiatan program',
+          'Mengelola arsip data mahasiswa dan pelaporan akademik agar operasional program berjalan lancar'
+        ]
+      },
+      {
+        company: 'Fakultas Psikologi UGM',
+        role: 'Asisten Kelas (Program Magister Psikologi)',
+        type: 'Paruh Waktu',
+        period: 'Feb 2026 - Des 2026',
+        description: 'Program Magister Psikologi',
+        highlights: [
+          'Membantu dosen pengampu dalam koordinasi dan administrasi kelas pada tingkat magister',
+          'Mendukung pelaksanaan mata kuliah Global Mental Health dan Clinical Psychology Research Methods',
+          'Mengkoordinasikan jadwal kelas, materi pembelajaran, dan komunikasi mahasiswa selama semester berlangsung'
+        ]
+      },
       {
         company: 'Biro Psikologi Detection',
         role: 'Administrator Tes Psikologi',
