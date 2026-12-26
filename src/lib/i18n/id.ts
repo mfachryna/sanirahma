@@ -16,8 +16,6 @@ export const id: Translations = {
     tagline: 'Psikologi Klinis & Kesejahteraan',
     stats: [
       { number: '11+', label: 'Pengalaman' },
-      { number: '200+', label: 'Klien' },
-      { number: '13+', label: 'Alat' },
       // { number: '3.82', label: 'IPK' }
     ]
   },

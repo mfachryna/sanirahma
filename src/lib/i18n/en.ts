@@ -14,8 +14,6 @@ export const en = {
     tagline: 'Clinical Psychology & Well-Being',
     stats: [
       { number: '11+', label: 'Experiences' },
-      { number: '200+', label: 'Clients' },
-      { number: '13+', label: 'Tools' },
       // { number: '3.82', label: 'GPA' }
     ]
   },
